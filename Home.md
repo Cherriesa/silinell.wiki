@@ -1,3 +1,6 @@
-Welcome to the silinell wiki!
+# **Welcome AJAJAJAJA!!**
 
-wikiwiki boom boom !! alala boom boom !!
+this is wiki of silinel status page , will update asap!
+
+## welcome to wikiwiki boom boom !! alala boom boom !!
+
